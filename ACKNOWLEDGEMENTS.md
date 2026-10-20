@@ -1,7 +1,7 @@
 # Acknowledgements
 
 Work: PP-SPEC-047: Proof of Efficacy Mapping to CSA MAESTRO
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 [ACKNOWLEDGED]
 None

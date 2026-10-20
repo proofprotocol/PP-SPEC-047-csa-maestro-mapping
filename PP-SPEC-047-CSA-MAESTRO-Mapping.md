@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Status | DRAFT v0.1 |
-| Author | Craig Ellrod, Nebulonium, Inc. (dba HACKERverse®) |
+| Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
 | License | Apache License 2.0 |
 | Maps to | Cloud Security Alliance MAESTRO (Multi-Agent Environment, Security, Threat, Risk, and Outcome) |
@@ -104,7 +104,7 @@ A framework mapping therefore establishes **interoperability**, not architectura
 
 ## 9. Relationship to Proof Protocol
 
-This mapping is part of the Proof Protocol specification family maintained by Nebulonium, Inc.
+This mapping is part of the Proof Protocol specification family maintained by Craig Thomas Ellrod.
 
 The relationship is intentionally asymmetric:
 
