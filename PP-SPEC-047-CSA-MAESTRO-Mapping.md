@@ -1,11 +1,14 @@
 # PP-SPEC-047: Proof of Efficacy Mapping to CSA MAESTRO
 
+<!-- DRAFT-BANNER -->
+> **DRAFT, under revision (December 7, 2026).** This specification is being corrected. Do not implement against this version until this notice is removed.
+
 | Field | Value |
 |---|---|
-| Status | DRAFT v0.1 |
+| Status | DRAFT v0.2 |
 | Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
-| License | CC BY 4.0 (earlier releases Apache License 2.0) |
+| License | CC BY 4.0 |
 | Maps to | Cloud Security Alliance MAESTRO (Multi-Agent Environment, Security, Threat, Risk, and Outcome) |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -120,7 +123,7 @@ The primary MAESTRO source is a CSA blog article by Ken Huang published February
 
 The CSA MAESTRO Threat Analyzer repository (github.com/CloudSecurityAlliance/MAESTRO) is distributed under the MIT License. That license covers the tool code, not the MAESTRO framework text. This specification does not use or incorporate that code.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and licensed under CC BY 4.0 (see LICENSE.md). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ### Required attribution
 
